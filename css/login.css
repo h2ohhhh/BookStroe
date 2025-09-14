@@ -1,0 +1,188 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+    
+}
+:root {
+  --bg:            #F6EEE6;
+  --surface:       #FFF9F4;
+  --ink:           #2B1B12;
+  --muted-ink:     #5C4A3E;
+  --header:        #5A3E2B;
+  --accent:        #C08A5A;
+  --line:          #E8D7C7;
+
+  --radius-lg: 1rem;
+  --shadow-sm: 0 6px 18px rgba(0,0,0,.08);
+  --shadow-md: 0 12px 30px rgba(0,0,0,.12);
+
+  --ff-display: "Oleo Script", cursive;
+  --ff-heading: "Merienda", sans-serif;
+  --ff-body: sans-serif;
+}
+
+
+.container{
+    height: 100vh;
+    display: flex;
+}
+.container aside{
+    background-image: 
+    linear-gradient(to top,rgba(0, 0, 0, 0.5) ,rgba(0, 0, 0, 0.5) )
+    ,
+    url('../images/logobackground.png');
+    flex-basis: 40%;
+    height: 100%;
+    background-position: center;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+    gap: 10px;
+}
+
+.container aside h2{
+    font-weight: 400;
+}
+
+.container aside p{
+    font-size: 10px;
+}
+
+.container aside button{
+    background-color: var(--accent);
+    color: #FFF;
+    font-weight: 400;
+    padding: 10px 10px;
+    width: 40%;
+    border: none;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+aside button:hover{
+    background-color: var(--header);
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.container main{
+    padding: 0 5%;
+    flex-basis: 70%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.container main .logo .arrow{
+
+    font-size: 20px;
+    cursor: pointer;
+    color: var(--muted-ink);
+    
+}
+.container main .logo{
+    flex-basis: 15%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.container main .logo img{
+    width: 120px;
+    
+}
+.container main .form-user{
+    height: 76%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.container main .form-user form{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+    width: 50%;
+}
+
+.container main .form-user form h1{
+    font-weight: 100;
+    color: var(--muted-ink);
+}
+.container main .form-user form input{
+    outline: none;
+    width: 100%;
+    border: none;
+    border-bottom: 1px solid var(--muted-ink);
+     padding-left: 10px;
+}
+.container main .form-user form input::placeholder{
+    font-size: 12px;
+   
+    opacity: 0.8;
+}
+.container main .form-user form .check-stay-sign-in {
+    display: flex;
+    align-items: center;
+    
+    gap: 8px; 
+    font-size: 14px;
+    color: #333;
+  
+    
+    
+}
+ .form-check{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    
+}
+a{
+    font-size: 12px;
+    text-decoration: none;
+    color: var(--muted-ink);
+    
+}
+.container main .form-user form .check-stay-sign-in input[type="checkbox"] {
+   
+   width: 15px;
+   height: 15px;
+    cursor: pointer;
+    accent-color: var(--accent); 
+     
+   
+}
+
+.container main .form-user form .check-stay-sign-in label {
+    cursor: pointer;
+    font-size: 12px;
+} 
+
+.container main .form-user form button{
+    width: 30%;
+    background-color: var(--accent);
+    border: none;
+    padding: 10px;
+    border-radius: 3px;
+    align-self: flex-start;
+    color: var(--bg);
+}
+
+.container main .form-user form button:hover{
+    background-color: var(--header);
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.container main footer{
+    flex-basis: 12%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 12px;
+}

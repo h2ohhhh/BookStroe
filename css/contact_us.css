@@ -1,0 +1,156 @@
+
+:root {
+  --bg: #F6EEE6;
+  --card-bg: #fff;
+  --text-color: #333;
+  --subtext-color: #444;
+  --primary: #5C4A3E;
+  --primary-hover: #C08A5A;
+  --shadow: rgba(0,0,0,0.1);
+}
+
+body.dark-mode {
+  --bg: #1e1e1e;
+  --card-bg: #2b2b2b;
+  --text-color: #f5f5f5;
+  --subtext-color: #ddd;
+  --primary: #5C4A3E;
+  --primary-hover: #C08A5A;
+  --shadow: rgba(255,255,255,0.05);
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: var(--bg);
+  margin: 0;
+  padding: 0;
+  color: var(--text-color);
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 40px;
+  background: var(--bg);
+
+}
+.arrow {
+  font-size: 20px;
+  color: var(--primary);
+  position: absolute;
+  top: 30px;
+  left: 20px;
+  text-decoration: none;
+}
+
+header  .arrow:hover {
+  color: var(--primary-hover);
+}
+.toggle-btn {
+  position: absolute;
+  top: 30px;
+  right: 20px;
+  border: none;
+  border-radius: 6px;
+  background: var(--primary);
+  color: #fff;
+  cursor: pointer;
+}
+.toggle-btn:hover {
+  background: var(--primary-hover);
+}
+
+.contact-section {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  padding: 50px;
+  background: var(--card-bg);
+  max-width: 1000px;
+  margin: 50px auto;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px var(--shadow);
+}
+
+.contact-info {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.contact-info h2 {
+  margin-bottom: 10px;
+  color: var(--text-color);
+}
+
+.info-item {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  color: var(--subtext-color);
+}
+
+.info-item i {
+  font-size: 20px;
+  color: var(--primary);
+}
+
+.social-icons {
+  display: flex;
+  gap: 15px;
+  margin-top: 10px;
+}
+
+.social-icons a {
+  font-size: 20px;
+  color: var(--subtext-color);
+  transition: color 0.3s;
+
+}
+
+.info-item a {
+  text-decoration: none;
+  color: var(--subtext-color);
+}
+.social-icons a:hover {
+  color: var(--primary-hover);
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+input, textarea {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 14px;
+  width: 100%;
+  background: var(--bg);
+  color: var(--text-color);
+}
+
+button {
+  padding: 12px;
+  background: var(--primary);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background: var(--primary-hover);
+}
+
+@media(max-width: 768px) {
+  
+  .contact-section {
+      grid-template-columns: 1fr;
+  }
+
+}

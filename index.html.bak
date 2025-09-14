@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>BookStore</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="logo" aria-label="BookStore home">
+      <span>B</span>ook<span>S</span>tore
+    </div>
+
+    <nav class="main-nav" aria-label="Primary">
+      <ul class="ulform">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Categories</a></li>
+        <li><a href="#">Contact Us</a></li>
+        <li><a href="#">Download a book</a></li>
+        <li><a href="#">Login</a></li>
+      </ul>
+    </nav>
+
+    <form id="searchForm" action="#" method="get" role="search">
+      <input 
+        type="search" 
+        name="search" 
+        id="searchInput"
+        placeholder="Search for a book..."
+        aria-label="Search for a book"
+      />
+    </form>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-inner">
+        <!-- WOWSlider placeholder -->
+        <div id="wowslider-container1" class="wow-shell">
+        <div class="wow-fallback">
+          <img src="images/image1.jpg" alt="">
+          </div>
+        </div>
+
+        <!-- صور مبعثرة -->
+        <div class="scatter">
+          <img class="sc-img i1" src="images/book1.jpg" alt="">
+          <img class="sc-img i2" src="images/book2.jpg" alt="">
+          <img class="sc-img i3" src="images/book3.jpg" alt="">
+          <img class="sc-img i4" src="images/book4.jpg" alt="">
+          <img class="sc-img i5" src="images/book5.jpg" alt="">
+          <img class="sc-img i6" src="images/book6.jpg" alt="">
+          <img class="sc-img i7" src="images/book7.jpg" alt="">
+          <img class="sc-img i8" src="images/book8.jpg" alt="">
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <small>&copy; <span id="year"></span> BookStore. All rights reserved.</small>
+  </footer>
+
+  <script>
+    // تحديث السنة تلقائيًا
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
